@@ -5,7 +5,7 @@
 
     <groupId>org.opendma</groupId>
     <artifactId>opendma-swing-gui</artifactId>
-    <version>0.9-SNAPSHOT</version>
+    <version>0.9</version>
     <name>OpenDMA Swing GUI</name>
     <description>Simple graphical user interface for OpenDMA</description>
     <url>https://opendma.org</url>
@@ -22,7 +22,7 @@
         <connection>scm:git:https://github.com/OpenDMA/opendma-swing-gui.git</connection>
         <developerConnection>scm:git:https://github.com/OpenDMA/opendma-swing-gui.git</developerConnection>
         <url>https://github.com/OpenDMA/opendma-swing-gui</url>
-        <tag>HEAD</tag>
+        <tag>0.9</tag>
     </scm>
 
     <issueManagement>
